@@ -1,0 +1,5 @@
+target/
+*.class
+warehouse.sqlite3
+.idea/
+*.iml
